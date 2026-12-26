@@ -1,0 +1,30 @@
+# Clearwall Waterproofing & Insulation
+
+> Waterproofing and insulation specialists across Cleveland and Northeast Ohio. Free inspections, honest diagnosis and warrantied work. This is a BuildrWeb concept demo, so contact details below are placeholders.
+
+Clearwall Waterproofing & Insulation is based at 3900 Kelham Avenue, Unit 9, Cleveland, OH 44114. Phone: (216) 555-0138. Opening hours: Mon to Fri 8am to 5:30pm, Sat 9am to 12pm. Areas served: Cleveland, Lakewood, Parma, Strongsville, Mentor.
+
+## Pages
+- [Home](https://insulation.buildrweb.com/): overview of Clearwall Waterproofing & Insulation, services, reviews, common questions and the contact form
+- [Water problems](https://insulation.buildrweb.com/#problems): Seepage, water intrusion, condensation and mold
+- [Wall layers](https://insulation.buildrweb.com/#wall): How a dry, warm wall is built layer by layer
+- [Services](https://insulation.buildrweb.com/#work): Insulation, tanking, replastering and roof membranes
+- [Questions](https://insulation.buildrweb.com/#faq): Answers to common questions about moisture and insulation
+
+## Services
+- Moisture inspections: seepage, water intrusion, condensation and mold
+- Exterior wall insulation
+- Attic and roof insulation
+- Interior wall insulation
+- Plaster and stucco repair
+- Basement waterproofing
+- Roof underlayment
+- Commercial and new construction insulation
+
+## Common questions
+- Is it a leak or condensation? They can look alike, and treating the wrong problem wastes money. We take moisture readings and look at the whole house before recommending anything.
+- Could insulation make moisture worse? Done badly, yes. We check ventilation and the condition of the walls first, and use breathable materials where the building needs them.
+- Do I need a permit for exterior wall insulation? Often, yes. Rules vary by city, and historic districts or HOAs may also need to approve changes to the exterior. We'll confirm what applies at the inspection.
+
+## Optional
+- [Robots](https://insulation.buildrweb.com/robots.txt)
